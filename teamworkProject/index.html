@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" class="bi bi-heart-fill" viewBox="0 0 16 16" aria-hidden="true">
+  <!-- <path d="M4 1c2 0 3 1.5 4 3 1-1.5 2-3 4-3 2.5 0 4 2 4 4.5 0 3-2.5 5.5-8 9.5C2.5 11 0 8.5 0 5.5 0 3 1.5 1 4 1"/> -->
+</svg>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            box-sizing: border-box;
+            padding: 10px 90px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            height: 70px;
+            background-color: rgb(9, 10, 77); 
+        }
+        .logo h4{
+            text-transform: uppercase;
+            color: white;
+        }
+        ul{
+            display: flex;
+            align-items: center;
+            color: white;
+            list-style-type: none;
+            gap: 10px;
+        }
+        ul li a{
+            text-decoration: none;
+            color: white;
+        }
+
+        ul button{
+            padding:10px 30px ;
+            border: none;
+            cursor: pointer;
+            background-color: aqua;
+            border-radius: 8px;
+        }
+        .menu li{
+            padding:10px 30px;
+             /* background-color: red; */
+        }
+        .menu li:hover{
+            color: rgb(134, 107, 59);
+            cursor: pointer;
+            border-radius: 8px;
+            background-color: rgb(2, 9, 195);
+            
+        }
+        a:hover{
+            color: white;
+        }
+        @media(max-width:834px){
+            .container{
+                padding: 5px 30px;
+                gap: 1px;
+            }
+        }
+        @media(max-width:430px){
+            .container{
+                display: flex;
+                justify-content: center;
+                
+                width: 100%;
+                padding: 5px 10px;
+                gap: 1px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <h4>e-commerce</h4>
+        </div>
+        <div class="menu">
+           <ul>
+            <li><a href="">
+                <i class="bi bi-house"></i>
+                Home</a></li>
+            <li><a href="">About Us</a></li>
+            <li><a href="">Skill</a></li>
+            <li><a href="">Project</a></li>
+            <button>contact</button>
+           </ul>
+        </div>
+    </div>
+</body>
+</html>
